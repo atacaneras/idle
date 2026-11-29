@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: melek-skinler_Atlas
+  m_EditorClassIdentifier: spine-unity::Spine.Unity.SpineAtlasAsset
+  serializedMaterialOverrides: []
+  textureLoadingMode: 0
+  onDemandTextureLoader: {fileID: 0}
+  atlasFile: {fileID: 4900000, guid: 3228ea14f62668246a2e0e3fbe30ac46, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 4984476a866e32a4681bd1ef1fe9b828, type: 2}
+  - {fileID: 2100000, guid: 763b4ce922e92da4683605488fc5821b, type: 2}
+  - {fileID: 2100000, guid: 8180fc1ca0da95f489b97b619ec4c67a, type: 2}
+  - {fileID: 2100000, guid: 0442145c94868c3488dc3fecff52e8a3, type: 2}
+  - {fileID: 2100000, guid: ceb661fc05a445c44b92f8f38e2872d5, type: 2}
+  - {fileID: 2100000, guid: ef1b4baeb3fc8724c8c36ac0f062e331, type: 2}
+  - {fileID: 2100000, guid: 8359453c88e6af9458b93c804498ed10, type: 2}

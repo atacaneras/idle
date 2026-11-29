@@ -1,0 +1,1232 @@
+fileFormatVersion: 2
+guid: 750c6437fa18ce24e8b04fa147398627
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7240559305303854945
+    second: melek-skinler_4_0
+  - first:
+      213: -8245757336235502941
+    second: melek-skinler_4_1
+  - first:
+      213: -4770362235733129388
+    second: melek-skinler_4_2
+  - first:
+      213: -1401487341629730005
+    second: melek-skinler_4_3
+  - first:
+      213: 5699483022564936734
+    second: melek-skinler_4_4
+  - first:
+      213: 3993191776572570146
+    second: melek-skinler_4_5
+  - first:
+      213: 606464151783719330
+    second: melek-skinler_4_6
+  - first:
+      213: -2866263791333923181
+    second: melek-skinler_4_7
+  - first:
+      213: 1500415312254907883
+    second: melek-skinler_4_8
+  - first:
+      213: 2655468267173494530
+    second: melek-skinler_4_9
+  - first:
+      213: 6254561689296856836
+    second: melek-skinler_4_10
+  - first:
+      213: -5055887107147831375
+    second: melek-skinler_4_11
+  - first:
+      213: 4821910241696860229
+    second: melek-skinler_4_12
+  - first:
+      213: 7276153421411573591
+    second: melek-skinler_4_13
+  - first:
+      213: -3854052450897424340
+    second: melek-skinler_4_14
+  - first:
+      213: 1622087264965989705
+    second: melek-skinler_4_15
+  - first:
+      213: 6992573941738514950
+    second: melek-skinler_4_16
+  - first:
+      213: 569400787429268903
+    second: melek-skinler_4_17
+  - first:
+      213: 477257956866798630
+    second: melek-skinler_4_18
+  - first:
+      213: 5605625041627968095
+    second: melek-skinler_4_19
+  - first:
+      213: 993999158835446379
+    second: melek-skinler_4_20
+  - first:
+      213: 5493272593402700006
+    second: melek-skinler_4_21
+  - first:
+      213: -3113298268934190825
+    second: melek-skinler_4_22
+  - first:
+      213: 448982499258171006
+    second: melek-skinler_4_23
+  - first:
+      213: 4800075141380575217
+    second: melek-skinler_4_24
+  - first:
+      213: -4614500143365214420
+    second: melek-skinler_4_25
+  - first:
+      213: 2278179564393847479
+    second: melek-skinler_4_26
+  - first:
+      213: -5177468630491271763
+    second: melek-skinler_4_27
+  - first:
+      213: -9021775814175485781
+    second: melek-skinler_4_28
+  - first:
+      213: 7769793807924413241
+    second: melek-skinler_4_29
+  - first:
+      213: -2868074424774240672
+    second: melek-skinler_4_30
+  - first:
+      213: 3576316977548170357
+    second: melek-skinler_4_31
+  - first:
+      213: -1350812650671711191
+    second: melek-skinler_4_32
+  - first:
+      213: 5545764807785596484
+    second: melek-skinler_4_33
+  - first:
+      213: 8913922870585472778
+    second: melek-skinler_4_34
+  - first:
+      213: 8405693899718301644
+    second: melek-skinler_4_35
+  - first:
+      213: -1794403262246706119
+    second: melek-skinler_4_36
+  - first:
+      213: -773085367577718161
+    second: melek-skinler_4_37
+  - first:
+      213: 4520695458841783996
+    second: melek-skinler_4_38
+  - first:
+      213: -7385564572061494920
+    second: melek-skinler_4_39
+  - first:
+      213: 1464989332738871719
+    second: melek-skinler_4_40
+  - first:
+      213: -5530654995184500255
+    second: melek-skinler_4_41
+  - first:
+      213: 7421760011443922694
+    second: melek-skinler_4_42
+  - first:
+      213: -4987456273230397044
+    second: melek-skinler_4_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: melek-skinler_4_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1700
+        width: 152
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90f6388cad548b90800000000000000
+      internalID: -7240559305303854945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_1
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1700
+        width: 280
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a29c9df36f219d80800000000000000
+      internalID: -8245757336235502941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_2
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1693
+        width: 291
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457403132d44ccdb0800000000000000
+      internalID: -4770362235733129388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_3
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 1686
+        width: 299
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2314fc20baec8ce0800000000000000
+      internalID: -1401487341629730005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_4
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1671
+        width: 169
+        height: 361
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c4a53ac91a81f40800000000000000
+      internalID: 5699483022564936734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_5
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 1826
+        width: 109
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a7e9293caaa6730800000000000000
+      internalID: 3993191776572570146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_6
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 1826
+        width: 111
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1c310dee79a6800800000000000000
+      internalID: 606464151783719330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_7
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 1784
+        width: 250
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3962af4944cf838d0800000000000000
+      internalID: -2866263791333923181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_8
+      rect:
+        serializedVersion: 2
+        x: 1751
+        y: 1791
+        width: 220
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5b286e6cb82d410800000000000000
+      internalID: 1500415312254907883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_9
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1314
+        width: 152
+        height: 380
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fb239d15e1ad420800000000000000
+      internalID: 2655468267173494530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_10
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1314
+        width: 151
+        height: 377
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4076e44e7baacc650800000000000000
+      internalID: 6254561689296856836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_11
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1314
+        width: 151
+        height: 373
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7e9f99671e5d9b0800000000000000
+      internalID: -5055887107147831375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_12
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 1314
+        width: 144
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548c82731dddae240800000000000000
+      internalID: 4821910241696860229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_13
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 1314
+        width: 280
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fda7e6cf61af460800000000000000
+      internalID: 7276153421411573591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_14
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 1667
+        width: 264
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20198e27b7a38ac0800000000000000
+      internalID: -3854052450897424340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_15
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 1505
+        width: 259
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9459bf6f5cfc28610800000000000000
+      internalID: 1622087264965989705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_16
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 1638
+        width: 278
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a2af6a3fc9a0160800000000000000
+      internalID: 6992573941738514950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_17
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1483
+        width: 168
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad9c85dffae6e700800000000000000
+      internalID: 569400787429268903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_18
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 1483
+        width: 87
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6243649459f8f9600800000000000000
+      internalID: 477257956866798630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_19
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 1483
+        width: 312
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52f446864e2bcd40800000000000000
+      internalID: 5605625041627968095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_20
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 1225
+        width: 259
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b628c61f7f46bcd00800000000000000
+      internalID: 993999158835446379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_21
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 1314
+        width: 280
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e02820b1560c3c40800000000000000
+      internalID: 5493272593402700006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_22
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1142
+        width: 114
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719c65828b75bc4d0800000000000000
+      internalID: -3113298268934190825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_23
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1142
+        width: 102
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e76aa443b1b3600800000000000000
+      internalID: 448982499258171006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_24
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1307
+        width: 119
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff0c21c8ea4d9240800000000000000
+      internalID: 4800075141380575217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_25
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1142
+        width: 286
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f2aba719006ffb0800000000000000
+      internalID: -4614500143365214420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_26
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 1225
+        width: 147
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7badf365e38bd9f10800000000000000
+      internalID: 2278179564393847479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_27
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 1060
+        width: 282
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dade6d346bfe528b0800000000000000
+      internalID: -5177468630491271763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_28
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1142
+        width: 103
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba01cd842b63cc280800000000000000
+      internalID: -9021775814175485781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_29
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 1142
+        width: 106
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9334d5b5d4ad3db60800000000000000
+      internalID: 7769793807924413241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_30
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1142
+        width: 173
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066d2f1a18d8238d0800000000000000
+      internalID: -2868074424774240672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_31
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 1142
+        width: 337
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57415fac751a1a130800000000000000
+      internalID: 3576316977548170357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_32
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 1063
+        width: 398
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cdb961d03f04de0800000000000000
+      internalID: -1350812650671711191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_33
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 1335
+        height: 1132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4464cefb5b386fc40800000000000000
+      internalID: 5545764807785596484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_34
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 908
+        width: 411
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a073a707f9d94bb70800000000000000
+      internalID: 8913922870585472778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_35
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 760
+        width: 275
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc79067011607a470800000000000000
+      internalID: 8405693899718301644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_36
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 743
+        width: 417
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934abf97dbff817e0800000000000000
+      internalID: -1794403262246706119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_37
+      rect:
+        serializedVersion: 2
+        x: 1774
+        y: 601
+        width: 265
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f625a7444f27545f0800000000000000
+      internalID: -773085367577718161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_38
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 528
+        width: 423
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe6cf1719cbcbe30800000000000000
+      internalID: 4520695458841783996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_39
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 422
+        width: 222
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8719090f624318990800000000000000
+      internalID: -7385564572061494920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_40
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 277
+        width: 447
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a113a94900b45410800000000000000
+      internalID: 1464989332738871719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_41
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 222
+        width: 229
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1c9c4a59a2f33b0800000000000000
+      internalID: -5530654995184500255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_42
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 4
+        width: 449
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607605288636ff660800000000000000
+      internalID: 7421760011443922694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: melek-skinler_4_43
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 4
+        width: 231
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c810f45b1fef8cab0800000000000000
+      internalID: -4987456273230397044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
