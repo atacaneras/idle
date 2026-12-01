@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: kazanci-iblis_Atlas
+  m_EditorClassIdentifier: spine-unity::Spine.Unity.SpineAtlasAsset
+  serializedMaterialOverrides: []
+  textureLoadingMode: 0
+  onDemandTextureLoader: {fileID: 0}
+  atlasFile: {fileID: 4900000, guid: 29f4a6bbba5db6d4383bfb939566215c, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 5e4b8bc4fc3b09c4dabb006b755166e4, type: 2}
+  - {fileID: 2100000, guid: aaa4e5a5143855748b393f473b720627, type: 2}
+  - {fileID: 2100000, guid: b1da4a149cd2ede4794e2e45dd19d8f3, type: 2}

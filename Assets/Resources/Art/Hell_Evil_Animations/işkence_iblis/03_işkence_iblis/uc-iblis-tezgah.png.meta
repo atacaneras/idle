@@ -1,0 +1,2232 @@
+fileFormatVersion: 2
+guid: 763b58456732dfd448d424ebc9f1da9f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3770711581424101089
+    second: uc-iblis-tezgah_0
+  - first:
+      213: -6611409792964625786
+    second: uc-iblis-tezgah_1
+  - first:
+      213: 3436599004140640859
+    second: uc-iblis-tezgah_2
+  - first:
+      213: 8028985158125418890
+    second: uc-iblis-tezgah_3
+  - first:
+      213: 3863441996658411620
+    second: uc-iblis-tezgah_4
+  - first:
+      213: 1464204016749551281
+    second: uc-iblis-tezgah_5
+  - first:
+      213: 3442381886006788796
+    second: uc-iblis-tezgah_6
+  - first:
+      213: 4136913329860650683
+    second: uc-iblis-tezgah_7
+  - first:
+      213: 8296568796666161297
+    second: uc-iblis-tezgah_8
+  - first:
+      213: -3995619601460752337
+    second: uc-iblis-tezgah_9
+  - first:
+      213: 8914755093331120597
+    second: uc-iblis-tezgah_10
+  - first:
+      213: 3960084712904590190
+    second: uc-iblis-tezgah_11
+  - first:
+      213: -7286311306529534123
+    second: uc-iblis-tezgah_12
+  - first:
+      213: -4327695161335807619
+    second: uc-iblis-tezgah_13
+  - first:
+      213: 3352524582993931833
+    second: uc-iblis-tezgah_14
+  - first:
+      213: 1259811452148070903
+    second: uc-iblis-tezgah_15
+  - first:
+      213: -8389216999927309056
+    second: uc-iblis-tezgah_16
+  - first:
+      213: -9023722501285671156
+    second: uc-iblis-tezgah_17
+  - first:
+      213: 4978170697879847115
+    second: uc-iblis-tezgah_18
+  - first:
+      213: -4286848402693044470
+    second: uc-iblis-tezgah_19
+  - first:
+      213: 8662917232880441614
+    second: uc-iblis-tezgah_20
+  - first:
+      213: -5015548215905638828
+    second: uc-iblis-tezgah_21
+  - first:
+      213: -8698877584623452341
+    second: uc-iblis-tezgah_22
+  - first:
+      213: -5851334227113571953
+    second: uc-iblis-tezgah_23
+  - first:
+      213: -4047152596997929678
+    second: uc-iblis-tezgah_24
+  - first:
+      213: 7227216765246382572
+    second: uc-iblis-tezgah_25
+  - first:
+      213: 1157464800146188860
+    second: uc-iblis-tezgah_26
+  - first:
+      213: -2024960478068670231
+    second: uc-iblis-tezgah_27
+  - first:
+      213: 5799497494140792939
+    second: uc-iblis-tezgah_28
+  - first:
+      213: -7784828316776078315
+    second: uc-iblis-tezgah_29
+  - first:
+      213: -3797387091964968161
+    second: uc-iblis-tezgah_30
+  - first:
+      213: 3778320920625029794
+    second: uc-iblis-tezgah_31
+  - first:
+      213: -2925375446656597824
+    second: uc-iblis-tezgah_32
+  - first:
+      213: 6155193844266668719
+    second: uc-iblis-tezgah_33
+  - first:
+      213: 7591097068139981530
+    second: uc-iblis-tezgah_34
+  - first:
+      213: 3281451661492080377
+    second: uc-iblis-tezgah_35
+  - first:
+      213: 8767907250042158536
+    second: uc-iblis-tezgah_36
+  - first:
+      213: -9186979356622596423
+    second: uc-iblis-tezgah_37
+  - first:
+      213: -4189565988505872504
+    second: uc-iblis-tezgah_38
+  - first:
+      213: 7861446816749303876
+    second: uc-iblis-tezgah_39
+  - first:
+      213: -56887523057849810
+    second: uc-iblis-tezgah_40
+  - first:
+      213: -4408567489674991280
+    second: uc-iblis-tezgah_41
+  - first:
+      213: -526482895850014052
+    second: uc-iblis-tezgah_42
+  - first:
+      213: -7030600513090866821
+    second: uc-iblis-tezgah_43
+  - first:
+      213: -7593591569525144334
+    second: uc-iblis-tezgah_44
+  - first:
+      213: -4766489820471679580
+    second: uc-iblis-tezgah_45
+  - first:
+      213: 1848042332092711664
+    second: uc-iblis-tezgah_46
+  - first:
+      213: -256088169797692338
+    second: uc-iblis-tezgah_47
+  - first:
+      213: 7969629383693182183
+    second: uc-iblis-tezgah_48
+  - first:
+      213: -6320644335474462201
+    second: uc-iblis-tezgah_49
+  - first:
+      213: 6577127375844785300
+    second: uc-iblis-tezgah_50
+  - first:
+      213: 1618130424731302594
+    second: uc-iblis-tezgah_51
+  - first:
+      213: -5175607807855700288
+    second: uc-iblis-tezgah_52
+  - first:
+      213: 7973545008954903446
+    second: uc-iblis-tezgah_53
+  - first:
+      213: -9013869642572048141
+    second: uc-iblis-tezgah_54
+  - first:
+      213: -3418171374212557271
+    second: uc-iblis-tezgah_55
+  - first:
+      213: -4824095905218195634
+    second: uc-iblis-tezgah_56
+  - first:
+      213: 8650192402047651192
+    second: uc-iblis-tezgah_57
+  - first:
+      213: 6561858498162251843
+    second: uc-iblis-tezgah_58
+  - first:
+      213: -7384098051109377595
+    second: uc-iblis-tezgah_59
+  - first:
+      213: -4174160591894732095
+    second: uc-iblis-tezgah_60
+  - first:
+      213: 5102946580645256283
+    second: uc-iblis-tezgah_61
+  - first:
+      213: 714537179351317990
+    second: uc-iblis-tezgah_62
+  - first:
+      213: 225130188944812731
+    second: uc-iblis-tezgah_63
+  - first:
+      213: -981837877446014646
+    second: uc-iblis-tezgah_64
+  - first:
+      213: -6049124593420110625
+    second: uc-iblis-tezgah_65
+  - first:
+      213: -1059159712539468177
+    second: uc-iblis-tezgah_66
+  - first:
+      213: 1430989782024696439
+    second: uc-iblis-tezgah_67
+  - first:
+      213: -5809049251030123494
+    second: uc-iblis-tezgah_68
+  - first:
+      213: -5020198351419462271
+    second: uc-iblis-tezgah_69
+  - first:
+      213: -2802536834042507931
+    second: uc-iblis-tezgah_70
+  - first:
+      213: 9056506721933539863
+    second: uc-iblis-tezgah_71
+  - first:
+      213: -933854919965417076
+    second: uc-iblis-tezgah_72
+  - first:
+      213: -9147000716837758963
+    second: uc-iblis-tezgah_73
+  - first:
+      213: 8860997714133874516
+    second: uc-iblis-tezgah_74
+  - first:
+      213: -4752295266164574379
+    second: uc-iblis-tezgah_75
+  - first:
+      213: 4961778032643795196
+    second: uc-iblis-tezgah_76
+  - first:
+      213: 5006351249762481979
+    second: uc-iblis-tezgah_77
+  - first:
+      213: 4696416790064234133
+    second: uc-iblis-tezgah_78
+  - first:
+      213: -4377517090804904787
+    second: uc-iblis-tezgah_79
+  - first:
+      213: -3729317363335866779
+    second: uc-iblis-tezgah_80
+  - first:
+      213: 5207319758995222535
+    second: uc-iblis-tezgah_81
+  - first:
+      213: -7645403210387827244
+    second: uc-iblis-tezgah_82
+  - first:
+      213: -987112590271865417
+    second: uc-iblis-tezgah_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1194
+        width: 418
+        height: 584
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e62c398432445430800000000000000
+      internalID: 3770711581424101089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_1
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1191
+        width: 48
+        height: 587
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68afdc172dd8f34a0800000000000000
+      internalID: -6611409792964625786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_2
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1592
+        width: 64
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a934d169041bf20800000000000000
+      internalID: 3436599004140640859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_3
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 1595
+        width: 182
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89f2f0467fac6f60800000000000000
+      internalID: 8028985158125418890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_4
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1583
+        width: 178
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468862dc604bd9530800000000000000
+      internalID: 3863441996658411620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_5
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 1552
+        width: 121
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be9e09abc5e15410800000000000000
+      internalID: 1464204016749551281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_6
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 1552
+        width: 83
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb28ca8361cc5cf20800000000000000
+      internalID: 3442381886006788796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_7
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 1552
+        width: 171
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb62ce451c4496930800000000000000
+      internalID: 4136913329860650683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_8
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 1542
+        width: 136
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19860eb0d55532370800000000000000
+      internalID: 8296568796666161297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_9
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1606
+        width: 92
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2018556425bc88c0800000000000000
+      internalID: -3995619601460752337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_10
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1756
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d11b95668297bb70800000000000000
+      internalID: 8914755093331120597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_11
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 1639
+        width: 112
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e630221a01c05f630800000000000000
+      internalID: 3960084712904590190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_12
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1717
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f0563a872d1ea90800000000000000
+      internalID: -7286311306529534123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_13
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1678
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d71076c0e20f0f3c0800000000000000
+      internalID: -4327695161335807619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_14
+      rect:
+        serializedVersion: 2
+        x: 1806
+        y: 1648
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e2e16885f868e20800000000000000
+      internalID: 3352524582993931833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_15
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1639
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9314947dfbb7110800000000000000
+      internalID: 1259811452148070903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_16
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 1614
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d1aa72693839b80800000000000000
+      internalID: -8389216999927309056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_17
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 1609
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f0b2fd13c45c280800000000000000
+      internalID: -9023722501285671156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_18
+      rect:
+        serializedVersion: 2
+        x: 1806
+        y: 1609
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0036ecfd3061540800000000000000
+      internalID: 4978170697879847115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_19
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1600
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07c787271e0284c0800000000000000
+      internalID: -4286848402693044470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_20
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 1600
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09d270435dd83870800000000000000
+      internalID: 8662917232880441614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_21
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 1500
+        width: 144
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456a91d9871356ab0800000000000000
+      internalID: -5015548215905638828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_22
+      rect:
+        serializedVersion: 2
+        x: 1796
+        y: 1434
+        width: 73
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f39e7ece0674780800000000000000
+      internalID: -8698877584623452341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_23
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 1183
+        width: 132
+        height: 409
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f898fcaa582ebcea0800000000000000
+      internalID: -5851334227113571953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_24
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1183
+        width: 128
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2358320e720a5d7c0800000000000000
+      internalID: -4047152596997929678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_25
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1183
+        width: 127
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce122474b5b3c4460800000000000000
+      internalID: 7227216765246382572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_26
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 1172
+        width: 376
+        height: 377
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a6bbc6a14201010800000000000000
+      internalID: 1157464800146188860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_27
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 1542
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e003848c25e5e3e0800000000000000
+      internalID: -2024960478068670231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_28
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 1542
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60b70e6e34fb7050800000000000000
+      internalID: 5799497494140792939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_29
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 1500
+        width: 88
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514e82544ebb6f390800000000000000
+      internalID: -7784828316776078315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_30
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 1246
+        width: 277
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1346cc2f88fc4bc0800000000000000
+      internalID: -3797387091964968161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_31
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 1408
+        width: 274
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a22841ebda4f6430800000000000000
+      internalID: 3778320920625029794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_32
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 1317
+        width: 282
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c04263d78af667d0800000000000000
+      internalID: -2925375446656597824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_33
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 1320
+        width: 54
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa29f239034ab6550800000000000000
+      internalID: 6155193844266668719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_34
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1209
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada2ef9609ef85960800000000000000
+      internalID: 7591097068139981530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_35
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 1170
+        width: 115
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fec9d676ee0a8d20800000000000000
+      internalID: 3281451661492080377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_36
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 1117
+        width: 184
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cdb556803ddda970800000000000000
+      internalID: 8767907250042158536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_37
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 1212
+        width: 324
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6d9a923fa418080800000000000000
+      internalID: -9186979356622596423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_38
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 129
+        height: 1184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8879c044eebabd5c0800000000000000
+      internalID: -4189565988505872504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_39
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 1018
+        width: 171
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448b7f46a38791d60800000000000000
+      internalID: 7861446816749303876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_40
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1020
+        width: 71
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a2cf36915e53ff0800000000000000
+      internalID: -56887523057849810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_41
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1020
+        width: 60
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0592699c93f91d2c0800000000000000
+      internalID: -4408567489674991280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_42
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 1017
+        width: 312
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a7a8c789e81b8f0800000000000000
+      internalID: -526482895850014052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_43
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 1016
+        width: 87
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b713a83451a4e6e90800000000000000
+      internalID: -7030600513090866821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_44
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 1013
+        width: 294
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f48d0933b42e9690800000000000000
+      internalID: -7593591569525144334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_45
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1170
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5254123c60addb0800000000000000
+      internalID: -4766489820471679580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_46
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 1159
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2454ea5b095a910800000000000000
+      internalID: 1848042332092711664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_47
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 1127
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4457089a21327cf0800000000000000
+      internalID: -256088169797692338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_48
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 1127
+        width: 122
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e42c8613bfc99e60800000000000000
+      internalID: 7969629383693182183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_49
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 957
+        width: 265
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702b570177f8848a0800000000000000
+      internalID: -6320644335474462201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_50
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 1120
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49cb9bf4086a64b50800000000000000
+      internalID: 6577127375844785300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_51
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 983
+        width: 191
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca7c5e4c01c47610800000000000000
+      internalID: 1618130424731302594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_52
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 3
+        width: 37
+        height: 1013
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6d50cce1c8c28b0800000000000000
+      internalID: -5175607807855700288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_53
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 614
+        width: 517
+        height: 403
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b8853a0f8b7ae60800000000000000
+      internalID: 7973545008954903446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_54
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 584
+        width: 305
+        height: 428
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8d0de415d48e280800000000000000
+      internalID: -9013869642572048141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_55
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 957
+        width: 110
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926d6a2de373090d0800000000000000
+      internalID: -3418171374212557271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_56
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 928
+        width: 225
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f8d07555e5d0db0800000000000000
+      internalID: -4824095905218195634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_57
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 839
+        width: 205
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d45d2b828ab0870800000000000000
+      internalID: 8650192402047651192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_58
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 582
+        width: 360
+        height: 371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348d651b987601b50800000000000000
+      internalID: 6561858498162251843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_59
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 580
+        width: 284
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9a8f4f1f9668990800000000000000
+      internalID: -7384098051109377595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_60
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 694
+        width: 205
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c22eacae076216c0800000000000000
+      internalID: -4174160591894732095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_61
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 2
+        width: 399
+        height: 610
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c9727e0ee41d640800000000000000
+      internalID: 5102946580645256283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_62
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1
+        width: 190
+        height: 581
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed7b0267cb8ae900800000000000000
+      internalID: 714537179351317990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_63
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 500
+        width: 64
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbaa54cc6b2df1300800000000000000
+      internalID: 225130188944812731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_64
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 580
+        width: 214
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a498ec707afcf52f0800000000000000
+      internalID: -981837877446014646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_65
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 500
+        width: 211
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd47d1f5b313d0ca0800000000000000
+      internalID: -6049124593420110625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_66
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 500
+        width: 328
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e1ea56adb1d41f0800000000000000
+      internalID: -1059159712539468177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_67
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 270
+        width: 330
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772bbc200a5ebd310800000000000000
+      internalID: 1430989782024696439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_68
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 538
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1cb99ddb7c126fa0800000000000000
+      internalID: -5809049251030123494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_69
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 538
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d24a1923ca45ab0800000000000000
+      internalID: -5020198351419462271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_70
+      rect:
+        serializedVersion: 2
+        x: 1806
+        y: 538
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56dc2f019936b19d0800000000000000
+      internalID: -2802536834042507931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_71
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 1
+        width: 339
+        height: 495
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a39c251ec2fad70800000000000000
+      internalID: 9056506721933539863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_72
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 336
+        width: 223
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81e5b7e5e74a03f0800000000000000
+      internalID: -933854919965417076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_73
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 461
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0854a89f435f0180800000000000000
+      internalID: -9147000716837758963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_74
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 420
+        width: 144
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4577f72397698fa70800000000000000
+      internalID: 8860997714133874516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_75
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 338
+        width: 42
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5577d7852a47c0eb0800000000000000
+      internalID: -4752295266164574379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_76
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 270
+        width: 142
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8e11205d6cbd440800000000000000
+      internalID: 4961778032643795196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_77
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 2
+        width: 279
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37fce6dfe12a7540800000000000000
+      internalID: 5006351249762481979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_78
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 129
+        width: 64
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e75f810360d2140800000000000000
+      internalID: 4696416790064234133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_79
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 132
+        width: 83
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac4f54266fef33c0800000000000000
+      internalID: -4377517090804904787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_80
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 132
+        width: 103
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5665ba7ed9dce3cc0800000000000000
+      internalID: -3729317363335866779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_81
+      rect:
+        serializedVersion: 2
+        x: 1655
+        y: 160
+        width: 215
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70078c23bbd144840800000000000000
+      internalID: 5207319758995222535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_82
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 4
+        width: 252
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5d338894216e590800000000000000
+      internalID: -7645403210387827244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: uc-iblis-tezgah_83
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 2
+        width: 221
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd978f34521d42f0800000000000000
+      internalID: -987112590271865417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
