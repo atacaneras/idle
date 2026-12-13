@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: 3fce92af105cf534592f8f960daff3d0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2903226005230165872
+    second: pardosulu-iblis_0
+  - first:
+      213: 6081152527053798650
+    second: pardosulu-iblis_1
+  - first:
+      213: 5539612743806535659
+    second: pardosulu-iblis_2
+  - first:
+      213: 2220799586492802681
+    second: pardosulu-iblis_3
+  - first:
+      213: 3136916694074193716
+    second: pardosulu-iblis_4
+  - first:
+      213: -7123846129870599925
+    second: pardosulu-iblis_5
+  - first:
+      213: -8321903562253547670
+    second: pardosulu-iblis_6
+  - first:
+      213: 5450609505277126657
+    second: pardosulu-iblis_7
+  - first:
+      213: -2068861991309430571
+    second: pardosulu-iblis_8
+  - first:
+      213: 9097050012034984409
+    second: pardosulu-iblis_9
+  - first:
+      213: 5902118830832799659
+    second: pardosulu-iblis_10
+  - first:
+      213: -4504131843981177225
+    second: pardosulu-iblis_11
+  - first:
+      213: 6932455268686283618
+    second: pardosulu-iblis_12
+  - first:
+      213: 5719087355875151841
+    second: pardosulu-iblis_13
+  - first:
+      213: -5333050296498935396
+    second: pardosulu-iblis_14
+  - first:
+      213: -284898278142164679
+    second: pardosulu-iblis_15
+  - first:
+      213: 6322098956558706497
+    second: pardosulu-iblis_16
+  - first:
+      213: 5488835586374095151
+    second: pardosulu-iblis_17
+  - first:
+      213: 8247048065609452713
+    second: pardosulu-iblis_18
+  - first:
+      213: -2714587135029809111
+    second: pardosulu-iblis_19
+  - first:
+      213: 7706240459499702290
+    second: pardosulu-iblis_20
+  - first:
+      213: -6857929310885603096
+    second: pardosulu-iblis_21
+  - first:
+      213: -7920370827917225947
+    second: pardosulu-iblis_22
+  - first:
+      213: 6056065150941197872
+    second: pardosulu-iblis_23
+  - first:
+      213: 2159760801545198682
+    second: pardosulu-iblis_24
+  - first:
+      213: 2340867055076835878
+    second: pardosulu-iblis_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pardosulu-iblis_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 607
+        width: 484
+        height: 498
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0906497845ba5b7d0800000000000000
+      internalID: -2903226005230165872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_1
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 604
+        width: 303
+        height: 503
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afcb2080108946450800000000000000
+      internalID: 6081152527053798650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_2
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 605
+        width: 466
+        height: 468
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7c0dbb078a0ec40800000000000000
+      internalID: 5539612743806535659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_3
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 579
+        width: 259
+        height: 477
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976ec36257dd1de10800000000000000
+      internalID: 2220799586492802681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_4
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 956
+        width: 215
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437f848fc11988b20800000000000000
+      internalID: 3136916694074193716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_5
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 943
+        width: 67
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09858a40b3032d90800000000000000
+      internalID: -7123846129870599925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_6
+      rect:
+        serializedVersion: 2
+        x: 1545
+        y: 651
+        width: 204
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67c1dc2dc8a28c80800000000000000
+      internalID: -8321903562253547670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_7
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 820
+        width: 118
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108296b677474ab40800000000000000
+      internalID: 5450609505277126657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_8
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 651
+        width: 229
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0b1beeafce943e0800000000000000
+      internalID: -2068861991309430571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_9
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 535
+        height: 597
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9ee47a9c63f3e70800000000000000
+      internalID: 9097050012034984409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_10
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 522
+        width: 137
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafceed4ec988e150800000000000000
+      internalID: 5902118830832799659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_11
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 522
+        width: 120
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e0af9a3fb1e71c0800000000000000
+      internalID: -4504131843981177225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_12
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 520
+        width: 93
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263c45f4657053060800000000000000
+      internalID: 6932455268686283618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_13
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 520
+        width: 105
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efcd5e26a74e5f40800000000000000
+      internalID: 5719087355875151841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_14
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 483
+        width: 132
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99a3e3d2033df5b0800000000000000
+      internalID: -5333050296498935396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_15
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 483
+        width: 123
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93147368686db0cf0800000000000000
+      internalID: -284898278142164679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_16
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 483
+        width: 151
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147ac8c418b9cb750800000000000000
+      internalID: 6322098956558706497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_17
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 460
+        width: 141
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21d95c72e24c2c40800000000000000
+      internalID: 5488835586374095151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_18
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 460
+        width: 358
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac493c5586637270800000000000000
+      internalID: 8247048065609452713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_19
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 1
+        width: 260
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920f3b81269d35ad0800000000000000
+      internalID: -2714587135029809111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_20
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 4
+        width: 268
+        height: 510
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21809365ed012fa60800000000000000
+      internalID: 7706240459499702290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_21
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 29
+        width: 397
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e89ce960adb3d0a0800000000000000
+      internalID: -6857929310885603096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_22
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 1
+        width: 258
+        height: 453
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52090a822b0351290800000000000000
+      internalID: -7920370827917225947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_23
+      rect:
+        serializedVersion: 2
+        x: 1747
+        y: 317
+        width: 201
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036f87a1b277b0450800000000000000
+      internalID: 6056065150941197872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_24
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 4
+        width: 136
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c1aef810309fd10800000000000000
+      internalID: 2159760801545198682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pardosulu-iblis_25
+      rect:
+        serializedVersion: 2
+        x: 1747
+        y: 4
+        width: 237
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62205442f2e6c7020800000000000000
+      internalID: 2340867055076835878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

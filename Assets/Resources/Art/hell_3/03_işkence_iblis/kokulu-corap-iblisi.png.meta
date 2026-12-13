@@ -1,0 +1,607 @@
+fileFormatVersion: 2
+guid: a8d8cac2ba20e0a489f9d55285eaa4f8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2941085672460254207
+    second: kokulu-corap-iblisi_0
+  - first:
+      213: -5764599311178606846
+    second: kokulu-corap-iblisi_1
+  - first:
+      213: 7088007452046306695
+    second: kokulu-corap-iblisi_2
+  - first:
+      213: -1210736366542698342
+    second: kokulu-corap-iblisi_3
+  - first:
+      213: -8369399126736735782
+    second: kokulu-corap-iblisi_4
+  - first:
+      213: -5565377798395479444
+    second: kokulu-corap-iblisi_5
+  - first:
+      213: -2659488758750613395
+    second: kokulu-corap-iblisi_6
+  - first:
+      213: 3607993328424613388
+    second: kokulu-corap-iblisi_7
+  - first:
+      213: 1688605779650044711
+    second: kokulu-corap-iblisi_8
+  - first:
+      213: -3369470446052281543
+    second: kokulu-corap-iblisi_9
+  - first:
+      213: -2404642234169855602
+    second: kokulu-corap-iblisi_10
+  - first:
+      213: 1302882882423899668
+    second: kokulu-corap-iblisi_11
+  - first:
+      213: 7490275791261028430
+    second: kokulu-corap-iblisi_12
+  - first:
+      213: 325167554999794317
+    second: kokulu-corap-iblisi_13
+  - first:
+      213: 1754301063684874253
+    second: kokulu-corap-iblisi_14
+  - first:
+      213: -6235131063402405633
+    second: kokulu-corap-iblisi_15
+  - first:
+      213: -6543833050861701324
+    second: kokulu-corap-iblisi_16
+  - first:
+      213: -674808431038042281
+    second: kokulu-corap-iblisi_17
+  - first:
+      213: 1807185851088842704
+    second: kokulu-corap-iblisi_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 822
+        width: 216
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1040407d92a2f27d0800000000000000
+      internalID: -2941085672460254207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_1
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 822
+        width: 208
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207dcb8f7770000b0800000000000000
+      internalID: -5764599311178606846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_2
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 807
+        width: 372
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78daa884939ad5260800000000000000
+      internalID: 7088007452046306695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_3
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 807
+        width: 321
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98439b70b9923fe0800000000000000
+      internalID: -1210736366542698342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_4
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 744
+        width: 133
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1746356dbe9db80800000000000000
+      internalID: -8369399126736735782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_5
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 803
+        width: 138
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6abac5016ec3c2b0800000000000000
+      internalID: -5565377798395479444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_6
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 390
+        height: 816
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6076828019971bd0800000000000000
+      internalID: -2659488758750613395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_7
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 581
+        width: 481
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c067ab4f0da221230800000000000000
+      internalID: 3607993328424613388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_8
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 584
+        width: 88
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72366bd82022f6710800000000000000
+      internalID: 1688605779650044711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_9
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 574
+        width: 263
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93370e54b7c3d31d0800000000000000
+      internalID: -3369470446052281543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_10
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 737
+        width: 143
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81776cd0aef0aed0800000000000000
+      internalID: -2404642234169855602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_11
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 4
+        width: 545
+        height: 574
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41640de1415c41210800000000000000
+      internalID: 1302882882423899668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_12
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 322
+        width: 178
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4052df952ec2f760800000000000000
+      internalID: 7490275791261028430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_13
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 568
+        width: 254
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8abe302b2a338400800000000000000
+      internalID: 325167554999794317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_14
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 457
+        width: 274
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00e602d587885810800000000000000
+      internalID: 1754301063684874253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_15
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 326
+        width: 337
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff065ed355d5879a0800000000000000
+      internalID: -6235131063402405633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_16
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 145
+        width: 179
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4377dedc282af25a0800000000000000
+      internalID: -6543833050861701324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_17
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 1
+        width: 334
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fe988ae4992a6f0800000000000000
+      internalID: -674808431038042281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kokulu-corap-iblisi_18
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 4
+        width: 189
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df2349e4f9641910800000000000000
+      internalID: 1807185851088842704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

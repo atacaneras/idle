@@ -1,0 +1,757 @@
+fileFormatVersion: 2
+guid: fdd187445a72dbe478428a62dd7c7e13
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5361745045392109988
+    second: borulu-iblis_0
+  - first:
+      213: 3061351295279557045
+    second: borulu-iblis_1
+  - first:
+      213: -6071008568766267337
+    second: borulu-iblis_2
+  - first:
+      213: 1172043736137001094
+    second: borulu-iblis_3
+  - first:
+      213: 2491532255596590803
+    second: borulu-iblis_4
+  - first:
+      213: 8591195080940959754
+    second: borulu-iblis_5
+  - first:
+      213: 5211053784050062651
+    second: borulu-iblis_6
+  - first:
+      213: -4628344970248339820
+    second: borulu-iblis_7
+  - first:
+      213: 3103450486762151147
+    second: borulu-iblis_8
+  - first:
+      213: 7255017222836563839
+    second: borulu-iblis_9
+  - first:
+      213: 8165436007692253018
+    second: borulu-iblis_10
+  - first:
+      213: 708480477586260800
+    second: borulu-iblis_11
+  - first:
+      213: 688792208895413332
+    second: borulu-iblis_12
+  - first:
+      213: 7149525896111641314
+    second: borulu-iblis_13
+  - first:
+      213: -1793657528873558313
+    second: borulu-iblis_14
+  - first:
+      213: 7053960190418639892
+    second: borulu-iblis_15
+  - first:
+      213: -3688371073989493828
+    second: borulu-iblis_16
+  - first:
+      213: 6287731312242957789
+    second: borulu-iblis_17
+  - first:
+      213: 5660873668422290515
+    second: borulu-iblis_18
+  - first:
+      213: -5584109395208718341
+    second: borulu-iblis_19
+  - first:
+      213: 1422673819891566686
+    second: borulu-iblis_20
+  - first:
+      213: 5731784364687850663
+    second: borulu-iblis_21
+  - first:
+      213: -7178571913620432432
+    second: borulu-iblis_22
+  - first:
+      213: 3584493103384805966
+    second: borulu-iblis_23
+  - first:
+      213: -1836753197968438469
+    second: borulu-iblis_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: borulu-iblis_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 545
+        width: 291
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1bec606beb86a40800000000000000
+      internalID: 5361745045392109988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_1
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 545
+        width: 209
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b9e1d788ca1c7a20800000000000000
+      internalID: 3061351295279557045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_2
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 454
+        width: 155
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730855e4fd17fbba0800000000000000
+      internalID: -6071008568766267337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_3
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 454
+        width: 204
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 688eaa9719fe34010800000000000000
+      internalID: 1172043736137001094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_4
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 451
+        width: 100
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d63341c263b39220800000000000000
+      internalID: 2491532255596590803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_5
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 668
+        width: 44
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08b193786e0a3770800000000000000
+      internalID: 8591195080940959754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_6
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 403
+        width: 110
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3552c7aec1615840800000000000000
+      internalID: 5211053784050062651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_7
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 394
+        width: 156
+        height: 280
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49eb16685c0d4cfb0800000000000000
+      internalID: -4628344970248339820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_8
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 476
+        height: 535
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec987166cba11b20800000000000000
+      internalID: 3103450486762151147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_9
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 454
+        width: 46
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7fa386b9bffea460800000000000000
+      internalID: 7255017222836563839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_10
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 451
+        width: 298
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a573ea269c4715170800000000000000
+      internalID: 8165436007692253018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_11
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 340
+        width: 189
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04304dc9d3705d900800000000000000
+      internalID: 708480477586260800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_12
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 463
+        width: 118
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c84475dd41f8900800000000000000
+      internalID: 688792208895413332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_13
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 463
+        width: 56
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2d0363ce7383360800000000000000
+      internalID: 7149525896111641314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_14
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 508
+        width: 44
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de59ce0bf5ab17e0800000000000000
+      internalID: -1793657528873558313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_15
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 1
+        width: 287
+        height: 449
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c56a17b63b4e160800000000000000
+      internalID: 7053960190418639892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_16
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 4
+        width: 276
+        height: 441
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbb70fcc0640dcc0800000000000000
+      internalID: -3688371073989493828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_17
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 403
+        width: 49
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd975d8052824750800000000000000
+      internalID: 6287731312242957789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_18
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 335
+        width: 201
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c4cacdb967f8e40800000000000000
+      internalID: 5660873668422290515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_19
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 4
+        width: 289
+        height: 393
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7b9a747124182b0800000000000000
+      internalID: -5584109395208718341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_20
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 342
+        width: 88
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5882e13d4a5eb310800000000000000
+      internalID: 1422673819891566686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_21
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 112
+        width: 107
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac7b5ae2836b8f40800000000000000
+      internalID: 5731784364687850663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_22
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 5
+        width: 260
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9de06d0e6906c90800000000000000
+      internalID: -7178571913620432432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_23
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 4
+        width: 260
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42c61f6c7daeb130800000000000000
+      internalID: 3584493103384805966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: borulu-iblis_24
+      rect:
+        serializedVersion: 2
+        x: 1403
+        y: 4
+        width: 75
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b470fa2ba8286e0800000000000000
+      internalID: -1836753197968438469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

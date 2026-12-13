@@ -1,0 +1,657 @@
+fileFormatVersion: 2
+guid: 37c5962d0eb897547a96cd0a005c621b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5614128730280743953
+    second: bulutlu-iblis_0
+  - first:
+      213: 2574324461147200600
+    second: bulutlu-iblis_1
+  - first:
+      213: 5199749026303339093
+    second: bulutlu-iblis_2
+  - first:
+      213: 5116566562853153025
+    second: bulutlu-iblis_3
+  - first:
+      213: 3763048546869491970
+    second: bulutlu-iblis_4
+  - first:
+      213: 6645118554653484120
+    second: bulutlu-iblis_5
+  - first:
+      213: 1460588094087500425
+    second: bulutlu-iblis_6
+  - first:
+      213: 5452466898182520786
+    second: bulutlu-iblis_7
+  - first:
+      213: -1321352041173695994
+    second: bulutlu-iblis_8
+  - first:
+      213: -4772310533450610982
+    second: bulutlu-iblis_9
+  - first:
+      213: 2888964842489315050
+    second: bulutlu-iblis_10
+  - first:
+      213: 350525305033734482
+    second: bulutlu-iblis_11
+  - first:
+      213: 151450953270951022
+    second: bulutlu-iblis_12
+  - first:
+      213: 1689805559018263088
+    second: bulutlu-iblis_13
+  - first:
+      213: 994701355273152509
+    second: bulutlu-iblis_14
+  - first:
+      213: 8292018233956243502
+    second: bulutlu-iblis_15
+  - first:
+      213: 7374547206263968874
+    second: bulutlu-iblis_16
+  - first:
+      213: -7944834544376622079
+    second: bulutlu-iblis_17
+  - first:
+      213: -947269933036126442
+    second: bulutlu-iblis_18
+  - first:
+      213: -1739480168385249161
+    second: bulutlu-iblis_19
+  - first:
+      213: 6117376978211583029
+    second: bulutlu-iblis_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bulutlu-iblis_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 546
+        width: 115
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114d2b3d55469ed40800000000000000
+      internalID: 5614128730280743953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_1
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 695
+        width: 56
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c17434576d9b320800000000000000
+      internalID: 2574324461147200600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_2
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 484
+        width: 116
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a6ef1a038392840800000000000000
+      internalID: 5199749026303339093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_3
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 421
+        width: 219
+        height: 280
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109e0802e22b10740800000000000000
+      internalID: 5116566562853153025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_4
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 407
+        width: 253
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209b4b447b8093430800000000000000
+      internalID: 3763048546869491970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_5
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 546
+        width: 309
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8546a7c3e14383c50800000000000000
+      internalID: 6645118554653484120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_6
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 546
+        width: 239
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982104f022d054410800000000000000
+      internalID: 1460588094087500425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_7
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 407
+        width: 134
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dfbeb761cd0bab40800000000000000
+      internalID: 5452466898182520786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_8
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 515
+        width: 249
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602ca92c15d99ade0800000000000000
+      internalID: -1321352041173695994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_9
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 473
+        width: 132
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad642d7cad855cdb0800000000000000
+      internalID: -4772310533450610982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_10
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 490
+        height: 536
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeefa25c73aa71820800000000000000
+      internalID: 2888964842489315050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_11
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 484
+        width: 32
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259325368e05dd400800000000000000
+      internalID: 350525305033734482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_12
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 484
+        width: 57
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6cfb9ee6df0a1200800000000000000
+      internalID: 151450953270951022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_13
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 380
+        width: 250
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03293c4f335637710800000000000000
+      internalID: 1689805559018263088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_14
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1
+        width: 244
+        height: 479
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7e7aacc93edcd00800000000000000
+      internalID: 994701355273152509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_15
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 4
+        width: 203
+        height: 411
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28160a96aa231370800000000000000
+      internalID: 8292018233956243502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_16
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 7
+        width: 394
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6496b0bc97a75660800000000000000
+      internalID: 7374547206263968874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_17
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 196
+        width: 217
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104dd2f43174eb190800000000000000
+      internalID: -7944834544376622079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_18
+      rect:
+        serializedVersion: 2
+        x: 1483
+        y: 4
+        width: 200
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f39f6c30f9ad2f0800000000000000
+      internalID: -947269933036126442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_19
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 230
+        width: 141
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7708f85c0002cd7e0800000000000000
+      internalID: -1739480168385249161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulutlu-iblis_20
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 4
+        width: 166
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534347f43f945e450800000000000000
+      internalID: 6117376978211583029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

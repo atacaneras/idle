@@ -1,0 +1,732 @@
+fileFormatVersion: 2
+guid: 0cc1e943b3de4344e88783970b6179ae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4541799166611697185
+    second: tahtali-iblis_0
+  - first:
+      213: -2645136783719038646
+    second: tahtali-iblis_1
+  - first:
+      213: -1548655691216697152
+    second: tahtali-iblis_2
+  - first:
+      213: -4946664588550792982
+    second: tahtali-iblis_3
+  - first:
+      213: -8114282105410186468
+    second: tahtali-iblis_4
+  - first:
+      213: -1669089260429553775
+    second: tahtali-iblis_5
+  - first:
+      213: -6220641307206993080
+    second: tahtali-iblis_6
+  - first:
+      213: 7821226343912623293
+    second: tahtali-iblis_7
+  - first:
+      213: -6995462698318640057
+    second: tahtali-iblis_8
+  - first:
+      213: 1192485438406179477
+    second: tahtali-iblis_9
+  - first:
+      213: -946476283047538336
+    second: tahtali-iblis_10
+  - first:
+      213: 70318779937175259
+    second: tahtali-iblis_11
+  - first:
+      213: -4201005345731231461
+    second: tahtali-iblis_12
+  - first:
+      213: -3107604645933079804
+    second: tahtali-iblis_13
+  - first:
+      213: 1683919007034965399
+    second: tahtali-iblis_14
+  - first:
+      213: 5731041926293160127
+    second: tahtali-iblis_15
+  - first:
+      213: -7919702620066845894
+    second: tahtali-iblis_16
+  - first:
+      213: 8592572565798234460
+    second: tahtali-iblis_17
+  - first:
+      213: -489398465444431138
+    second: tahtali-iblis_18
+  - first:
+      213: -4596640703014019994
+    second: tahtali-iblis_19
+  - first:
+      213: -4387429354291441250
+    second: tahtali-iblis_20
+  - first:
+      213: 5816599688397588460
+    second: tahtali-iblis_21
+  - first:
+      213: 4604758703479607125
+    second: tahtali-iblis_22
+  - first:
+      213: 3605698199627382277
+    second: tahtali-iblis_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tahtali-iblis_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 619
+        width: 130
+        height: 385
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1d1f0b8b948f0c0800000000000000
+      internalID: -4541799166611697185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_1
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 619
+        width: 196
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a418b181c169a4bd0800000000000000
+      internalID: -2645136783719038646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_2
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 965
+        width: 53
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c844ad9ad1128ae0800000000000000
+      internalID: -1548655691216697152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_3
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 965
+        width: 53
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae81d68e3cae95bb0800000000000000
+      internalID: -4946664588550792982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_4
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 540
+        width: 496
+        height: 454
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1397bb9a67446f80800000000000000
+      internalID: -8114282105410186468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_5
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 816
+        width: 263
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f4dad292436d8e0800000000000000
+      internalID: -1669089260429553775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_6
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 816
+        width: 96
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b3ec080b7dba9a0800000000000000
+      internalID: -6220641307206993080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_7
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 803
+        width: 249
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbcc6d0dbe39a8c60800000000000000
+      internalID: 7821226343912623293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_8
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 619
+        width: 137
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74cc83b4dbf1bee90800000000000000
+      internalID: -6995462698318640057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_9
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 619
+        width: 253
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ab60c203f8c8010800000000000000
+      internalID: 1192485438406179477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_10
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 840
+        width: 93
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0619e90d5d07dd2f0800000000000000
+      internalID: -946476283047538336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_11
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 846
+        width: 21
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6b13bce82d9f000800000000000000
+      internalID: 70318779937175259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_12
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 4
+        width: 566
+        height: 609
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b114c2c55e703b5c0800000000000000
+      internalID: -4201005345731231461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_13
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1
+        width: 194
+        height: 535
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4032ec01a029fd4d0800000000000000
+      internalID: -3107604645933079804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_14
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 483
+        width: 266
+        height: 327
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79df8d44a6b7e5710800000000000000
+      internalID: 1683919007034965399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_15
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 533
+        width: 113
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb003918440c88f40800000000000000
+      internalID: 5731041926293160127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_16
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 533
+        width: 232
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b6f2c6d60971290800000000000000
+      internalID: -7919702620066845894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_17
+      rect:
+        serializedVersion: 2
+        x: 1875
+        y: 533
+        width: 124
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59ab232933fe3770800000000000000
+      internalID: 8592572565798234460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_18
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 1
+        width: 448
+        height: 494
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda309940be4539f0800000000000000
+      internalID: -489398465444431138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_19
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 5
+        width: 297
+        height: 475
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c5fb872a37530c0800000000000000
+      internalID: -4596640703014019994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_20
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 301
+        width: 431
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9156547f38bc13c0800000000000000
+      internalID: -4387429354291441250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_21
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 170
+        width: 69
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce706935996b8b050800000000000000
+      internalID: 5816599688397588460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_22
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 4
+        width: 440
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f4a4dc4a367ef30800000000000000
+      internalID: 4604758703479607125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tahtali-iblis_23
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 172
+        width: 188
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e3e04a8630a0230800000000000000
+      internalID: 3605698199627382277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
