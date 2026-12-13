@@ -10,12 +10,12 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f1b3b4b945939a54ea0b23d3396115fb, type: 3}
-  m_Name: itaatkar_iblis_SkeletonData
+  m_Name: kompakt-ucan-imp_SkeletonData
   m_EditorClassIdentifier: spine-unity::Spine.Unity.SkeletonDataAsset
   atlasAssets:
-  - {fileID: 11400000, guid: 3c5a5eefc684a8748b918af2339a2140, type: 2}
+  - {fileID: 11400000, guid: 2f9a5d54534b21845afde0e69a797ca9, type: 2}
   scale: 0.01
-  skeletonJSON: {fileID: 4900000, guid: d7c7dc7d9e36c44418ce7364a64a2b79, type: 3}
+  skeletonJSON: {fileID: 4900000, guid: f79821a33267a80468c3898c7461c881, type: 3}
   isUpgradingBlendModeMaterials: 0
   blendModeMaterials:
     requiresBlendModeMaterials: 0

@@ -1,58 +1,58 @@
 fileFormatVersion: 2
-guid: cc95ebfae95d0d74395fe9cdc859bd9d
+guid: 01a3d82cfcc50d74da129820e064ba32
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3101138626236224336
-    second: itaatkar_iblis_0
+      213: 1093003896347062985
+    second: kompakt-ucan-imp_0
   - first:
-      213: -2337706726698599334
-    second: itaatkar_iblis_1
+      213: 3057050086401467878
+    second: kompakt-ucan-imp_1
   - first:
-      213: 6670968698040010136
-    second: itaatkar_iblis_2
+      213: -6747197720510378257
+    second: kompakt-ucan-imp_2
   - first:
-      213: -6268058828241288695
-    second: itaatkar_iblis_3
+      213: -6210446162211598202
+    second: kompakt-ucan-imp_3
   - first:
-      213: -4876666932348213051
-    second: itaatkar_iblis_4
+      213: 6408507189568369152
+    second: kompakt-ucan-imp_4
   - first:
-      213: 3737784154467236826
-    second: itaatkar_iblis_5
+      213: -5536181417256961094
+    second: kompakt-ucan-imp_5
   - first:
-      213: -7867029921930859879
-    second: itaatkar_iblis_6
+      213: -8915938918529536861
+    second: kompakt-ucan-imp_6
   - first:
-      213: 7885046052526693173
-    second: itaatkar_iblis_7
+      213: -6410105394126698063
+    second: kompakt-ucan-imp_7
   - first:
-      213: 3288546302003679692
-    second: itaatkar_iblis_8
+      213: 7376281248731106258
+    second: kompakt-ucan-imp_8
   - first:
-      213: 4454864884615091278
-    second: itaatkar_iblis_9
+      213: -7217415943421225715
+    second: kompakt-ucan-imp_9
   - first:
-      213: -8767378506552679143
-    second: itaatkar_iblis_10
+      213: 4852659922762689055
+    second: kompakt-ucan-imp_10
   - first:
-      213: -4116758241674945666
-    second: itaatkar_iblis_11
+      213: -373704590973255139
+    second: kompakt-ucan-imp_11
   - first:
-      213: -1314788372765568544
-    second: itaatkar_iblis_12
+      213: -3724048487893663360
+    second: kompakt-ucan-imp_12
   - first:
-      213: 5878632472199932353
-    second: itaatkar_iblis_13
+      213: -101549581864017462
+    second: kompakt-ucan-imp_13
   - first:
-      213: 7133294215289953836
-    second: itaatkar_iblis_14
+      213: -1646922193704467058
+    second: kompakt-ucan-imp_14
   - first:
-      213: -742318612156599431
-    second: itaatkar_iblis_15
+      213: 4854858398342341944
+    second: kompakt-ucan-imp_15
   - first:
-      213: -4090756474387379453
-    second: itaatkar_iblis_16
+      213: 6883696338066172163
+    second: kompakt-ucan-imp_16
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -159,43 +159,17 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: iOS
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: itaatkar_iblis_0
+      name: kompakt-ucan-imp_0
       rect:
         serializedVersion: 2
         x: 1
         y: 1
-        width: 566
-        height: 567
+        width: 451
+        height: 505
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -204,41 +178,19 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0539d086625790b20800000000000000
-      internalID: 3101138626236224336
+      spriteID: 9c272e3b0412b2f00800000000000000
+      internalID: 1093003896347062985
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: itaatkar_iblis_1
+      name: kompakt-ucan-imp_1
       rect:
         serializedVersion: 2
-        x: 567
-        y: 381
-        width: 301
-        height: 177
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a5cb6162e1cce8fd0800000000000000
-      internalID: -2337706726698599334
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: itaatkar_iblis_2
-      rect:
-        serializedVersion: 2
-        x: 868
-        y: 381
-        width: 256
+        x: 452
+        y: 400
+        width: 277
         height: 159
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -248,20 +200,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 895cc62cfaa049c50800000000000000
-      internalID: 6670968698040010136
+      spriteID: 6e5698c4bd2dc6a20800000000000000
+      internalID: 3057050086401467878
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: itaatkar_iblis_3
+      name: kompakt-ucan-imp_2
       rect:
         serializedVersion: 2
-        x: 1124
-        y: 320
-        width: 228
-        height: 253
+        x: 729
+        y: 400
+        width: 265
+        height: 158
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -270,20 +222,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9024d6f84b16309a0800000000000000
-      internalID: -6268058828241288695
+      spriteID: fee47afdb632d52a0800000000000000
+      internalID: -6747197720510378257
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: itaatkar_iblis_4
+      name: kompakt-ucan-imp_3
       rect:
         serializedVersion: 2
-        x: 1352
-        y: 301
-        width: 280
-        height: 267
+        x: 994
+        y: 400
+        width: 238
+        height: 162
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -292,20 +244,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5c8ad714349925cb0800000000000000
-      internalID: -4876666932348213051
+      spriteID: 68090bcae1010d9a0800000000000000
+      internalID: -6210446162211598202
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: itaatkar_iblis_5
+      name: kompakt-ucan-imp_4
       rect:
         serializedVersion: 2
-        x: 1632
-        y: 291
-        width: 146
-        height: 266
+        x: 1232
+        y: 372
+        width: 206
+        height: 183
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -314,20 +266,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: adb7a1682e64fd330800000000000000
-      internalID: 3737784154467236826
+      spriteID: 00272cec5579fe850800000000000000
+      internalID: 6408507189568369152
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: itaatkar_iblis_6
+      name: kompakt-ucan-imp_5
       rect:
         serializedVersion: 2
-        x: 1778
-        y: 291
-        width: 146
-        height: 226
+        x: 1438
+        y: 328
+        width: 162
+        height: 203
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -336,20 +288,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 99a21f1a7f1b2d290800000000000000
-      internalID: -7867029921930859879
+      spriteID: abbb74c35588b23b0800000000000000
+      internalID: -5536181417256961094
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: itaatkar_iblis_7
+      name: kompakt-ucan-imp_6
       rect:
         serializedVersion: 2
-        x: 1924
-        y: 285
-        width: 126
-        height: 226
+        x: 1600
+        y: 453
+        width: 271
+        height: 81
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -358,20 +310,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 53b1376ab9f4d6d60800000000000000
-      internalID: 7885046052526693173
+      spriteID: 3ac67f1dac8344480800000000000000
+      internalID: -8915938918529536861
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: itaatkar_iblis_8
+      name: kompakt-ucan-imp_7
       rect:
         serializedVersion: 2
-        x: 2050
-        y: 211
-        width: 94
-        height: 219
+        x: 1620
+        y: 188
+        width: 333
+        height: 265
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -380,42 +332,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cc19a5e207343ad20800000000000000
-      internalID: 3288546302003679692
+      spriteID: 1b943423b1bba07a0800000000000000
+      internalID: -6410105394126698063
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: itaatkar_iblis_9
+      name: kompakt-ucan-imp_8
       rect:
         serializedVersion: 2
-        x: 570
-        y: 4
-        width: 341
-        height: 373
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e4418d9720cd2dd30800000000000000
-      internalID: 4454864884615091278
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: itaatkar_iblis_10
-      rect:
-        serializedVersion: 2
-        x: 915
+        x: 452
         y: 1
-        width: 138
-        height: 346
+        width: 312
+        height: 399
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -424,20 +354,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 915688923b3045680800000000000000
-      internalID: -8767378506552679143
+      spriteID: 2db0ef9e6b0dd5660800000000000000
+      internalID: 7376281248731106258
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: itaatkar_iblis_11
+      name: kompakt-ucan-imp_9
       rect:
         serializedVersion: 2
-        x: 1053
-        y: 1
-        width: 118
-        height: 319
+        x: 764
+        y: 241
+        width: 236
+        height: 159
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -446,108 +376,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e7b9dc2d0365ed6c0800000000000000
-      internalID: -4116758241674945666
+      spriteID: d051320607696db90800000000000000
+      internalID: -7217415943421225715
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: itaatkar_iblis_12
+      name: kompakt-ucan-imp_10
       rect:
         serializedVersion: 2
-        x: 1171
-        y: 1
-        width: 291
-        height: 300
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0e19e76e0fee0cde0800000000000000
-      internalID: -1314788372765568544
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: itaatkar_iblis_13
-      rect:
-        serializedVersion: 2
-        x: 1462
-        y: 1
-        width: 152
-        height: 291
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1c9ad8e4619159150800000000000000
-      internalID: 5878632472199932353
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: itaatkar_iblis_14
-      rect:
-        serializedVersion: 2
-        x: 1614
-        y: 211
-        width: 199
-        height: 80
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c2ed4b48b4d8ef260800000000000000
-      internalID: 7133294215289953836
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: itaatkar_iblis_15
-      rect:
-        serializedVersion: 2
-        x: 1614
-        y: 1
-        width: 606
-        height: 210
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 973be3cb721c2b5f0800000000000000
-      internalID: -742318612156599431
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: itaatkar_iblis_16
-      rect:
-        serializedVersion: 2
-        x: 1813
-        y: 211
+        x: 1000
+        y: 241
         width: 205
-        height: 74
+        height: 120
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -556,8 +398,140 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 30bc28909a6ba37c0800000000000000
-      internalID: -4090756474387379453
+      spriteID: f1a6b004d7c185340800000000000000
+      internalID: 4852659922762689055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kompakt-ucan-imp_11
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 241
+        width: 184
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d124b1c87a550daf0800000000000000
+      internalID: -373704590973255139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kompakt-ucan-imp_12
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 231
+        width: 231
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08184c091a5815cc0800000000000000
+      internalID: -3724048487893663360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kompakt-ucan-imp_13
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 5
+        width: 505
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1e7ed7139379ef0800000000000000
+      internalID: -101549581864017462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kompakt-ucan-imp_14
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 1
+        width: 258
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85c9879df4f429e0800000000000000
+      internalID: -1646922193704467058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kompakt-ucan-imp_15
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 1
+        width: 184
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835640cbdfbef5340800000000000000
+      internalID: 4854858398342341944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kompakt-ucan-imp_16
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 1
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309671c195dc78f50800000000000000
+      internalID: 6883696338066172163
       vertices: []
       indices: 
       edges: []

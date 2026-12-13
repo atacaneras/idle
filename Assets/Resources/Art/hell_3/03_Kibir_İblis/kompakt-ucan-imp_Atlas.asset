@@ -10,11 +10,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
-  m_Name: itaatkar_iblis_Atlas
+  m_Name: kompakt-ucan-imp_Atlas
   m_EditorClassIdentifier: spine-unity::Spine.Unity.SpineAtlasAsset
   serializedMaterialOverrides: []
   textureLoadingMode: 0
   onDemandTextureLoader: {fileID: 0}
-  atlasFile: {fileID: 4900000, guid: 2b53d2937954e384d82ec8b8c5fe0585, type: 3}
+  atlasFile: {fileID: 4900000, guid: 4db480ff7694c0843809a6b3bdc48aa1, type: 3}
   materials:
-  - {fileID: 2100000, guid: 4c310a0ba80247d4c863aeb2634b2d11, type: 2}
+  - {fileID: 2100000, guid: 69719ba48640ec24bba0b09d5f4845cf, type: 2}
