@@ -1,0 +1,1057 @@
+fileFormatVersion: 2
+guid: 6cde27b32b57e7a4490f8fb872ce52c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2733151417563553958
+    second: soylu-iblis_0
+  - first:
+      213: 4189312872415243295
+    second: soylu-iblis_1
+  - first:
+      213: -7081343143572404552
+    second: soylu-iblis_2
+  - first:
+      213: 1949440262526826049
+    second: soylu-iblis_3
+  - first:
+      213: 3549819716317567925
+    second: soylu-iblis_4
+  - first:
+      213: -1328395416512894994
+    second: soylu-iblis_5
+  - first:
+      213: -2338759778290752530
+    second: soylu-iblis_6
+  - first:
+      213: 495138563555620364
+    second: soylu-iblis_7
+  - first:
+      213: 6990303935521588849
+    second: soylu-iblis_8
+  - first:
+      213: -8996045806243383821
+    second: soylu-iblis_9
+  - first:
+      213: -2514818723536345315
+    second: soylu-iblis_10
+  - first:
+      213: -1359887800396023940
+    second: soylu-iblis_11
+  - first:
+      213: -6679794185667751906
+    second: soylu-iblis_12
+  - first:
+      213: 6689368401894883239
+    second: soylu-iblis_13
+  - first:
+      213: -5383310350661713393
+    second: soylu-iblis_14
+  - first:
+      213: -1388384911401906354
+    second: soylu-iblis_15
+  - first:
+      213: 2410218111264498894
+    second: soylu-iblis_16
+  - first:
+      213: -7617035628985702995
+    second: soylu-iblis_17
+  - first:
+      213: -6685819742066607437
+    second: soylu-iblis_18
+  - first:
+      213: 5492776289263372142
+    second: soylu-iblis_19
+  - first:
+      213: -2029222486963946175
+    second: soylu-iblis_20
+  - first:
+      213: 8062411496261265068
+    second: soylu-iblis_21
+  - first:
+      213: -8738366675023228809
+    second: soylu-iblis_22
+  - first:
+      213: 1613705947376092168
+    second: soylu-iblis_23
+  - first:
+      213: -381537089684362267
+    second: soylu-iblis_24
+  - first:
+      213: 1269339905038117542
+    second: soylu-iblis_25
+  - first:
+      213: -7899597726246613063
+    second: soylu-iblis_26
+  - first:
+      213: -5868709659640055131
+    second: soylu-iblis_27
+  - first:
+      213: 1007898889083575803
+    second: soylu-iblis_28
+  - first:
+      213: -5421516268262273272
+    second: soylu-iblis_29
+  - first:
+      213: 2577617343414276051
+    second: soylu-iblis_30
+  - first:
+      213: -4965228287947036830
+    second: soylu-iblis_31
+  - first:
+      213: 2569440900410932355
+    second: soylu-iblis_32
+  - first:
+      213: -8842626933940547763
+    second: soylu-iblis_33
+  - first:
+      213: 5694460397028280264
+    second: soylu-iblis_34
+  - first:
+      213: -8423584172588317103
+    second: soylu-iblis_35
+  - first:
+      213: 4997529788153867784
+    second: soylu-iblis_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: soylu-iblis_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 798
+        width: 365
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5fd4ce3445e11ad0800000000000000
+      internalID: -2733151417563553958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_1
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1090
+        width: 79
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c284d8cdd632a30800000000000000
+      internalID: 4189312872415243295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_2
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 966
+        width: 367
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b608b2fde30abd90800000000000000
+      internalID: -7081343143572404552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_3
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 1095
+        width: 110
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14671c6179dcd0b10800000000000000
+      internalID: 1949440262526826049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_4
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 1095
+        width: 102
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb59c7693e734130800000000000000
+      internalID: 3549819716317567925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_5
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 1085
+        width: 106
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7ed752867909de0800000000000000
+      internalID: -1328395416512894994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_6
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 1085
+        width: 97
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee322087f5e0b8fd0800000000000000
+      internalID: -2338759778290752530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_7
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 1085
+        width: 39
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06745376e51fd600800000000000000
+      internalID: 495138563555620364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_8
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 1022
+        width: 214
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17687c4a46c820160800000000000000
+      internalID: 6990303935521588849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_9
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 1025
+        width: 81
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f578b79000a72380800000000000000
+      internalID: -8996045806243383821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_10
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 856
+        width: 168
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d176d1de1b1991dd0800000000000000
+      internalID: -2514818723536345315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_11
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 900
+        width: 88
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77f1032045b02de0800000000000000
+      internalID: -1359887800396023940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_12
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 961
+        width: 215
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10dd86449a9c43a0800000000000000
+      internalID: -6679794185667751906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_13
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 920
+        width: 294
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afbaa6ae1965dc50800000000000000
+      internalID: 6689368401894883239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_14
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 752
+        width: 308
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02002112c3aa45b0800000000000000
+      internalID: -5383310350661713393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_15
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 762
+        width: 110
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f806077477bbce0800000000000000
+      internalID: -1388384911401906354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_16
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 431
+        width: 353
+        height: 525
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec422213a90d27120800000000000000
+      internalID: 2410218111264498894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_17
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 429
+        width: 214
+        height: 523
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da520d4c37ada4690800000000000000
+      internalID: -7617035628985702995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_18
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 884
+        width: 54
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba73d91e523733a0800000000000000
+      internalID: -6685819742066607437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_19
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 433
+        width: 348
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e674b30eee24a3c40800000000000000
+      internalID: 5492776289263372142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_20
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 612
+        width: 127
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d774e36e0c6d3e0800000000000000
+      internalID: -2029222486963946175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_21
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 620
+        width: 295
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6ada31a8073ef60800000000000000
+      internalID: 8062411496261265068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_22
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 752
+        width: 47
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77011229ec51bb680800000000000000
+      internalID: -8738366675023228809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_23
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 620
+        width: 388
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80489456209056610800000000000000
+      internalID: 1613705947376092168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_24
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 547
+        width: 115
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb2ab4d90284baf0800000000000000
+      internalID: -381537089684362267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_25
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 436
+        width: 127
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa660b1be99d9110800000000000000
+      internalID: 1269339905038117542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_26
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 484
+        width: 208
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf469ac8bdfe5290800000000000000
+      internalID: -7899597726246613063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_27
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 391
+        width: 240
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa304788a72e8ea0800000000000000
+      internalID: -5868709659640055131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_28
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 547
+        width: 39
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd565513b6ccfd00800000000000000
+      internalID: 1007898889083575803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_29
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 513
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fc93eada7e2c4b0800000000000000
+      internalID: -5421516268262273272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_30
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 367
+        width: 119
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df0819215985c320800000000000000
+      internalID: 2577617343414276051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_31
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 6
+        width: 486
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2672234dd27f71bb0800000000000000
+      internalID: -4965228287947036830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_32
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 21
+        width: 604
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c7a5ca2ec78a320800000000000000
+      internalID: 2569440900410932355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_33
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 5
+        width: 299
+        height: 425
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f0c2167ada84580800000000000000
+      internalID: -8842626933940547763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_34
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 2
+        width: 167
+        height: 380
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c786608f89c60f40800000000000000
+      internalID: 5694460397028280264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_35
+      rect:
+        serializedVersion: 2
+        x: 1871
+        y: 367
+        width: 53
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156454933da691b80800000000000000
+      internalID: -8423584172588317103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: soylu-iblis_36
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 6
+        width: 224
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e28514ddaca5540800000000000000
+      internalID: 4997529788153867784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

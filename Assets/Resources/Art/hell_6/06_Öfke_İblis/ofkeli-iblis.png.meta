@@ -1,0 +1,957 @@
+fileFormatVersion: 2
+guid: 36684e118389b1f4e9667903f89e460a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4632398213099445189
+    second: ofkeli-iblis_0
+  - first:
+      213: -1459193312945500686
+    second: ofkeli-iblis_1
+  - first:
+      213: -8572077277560135815
+    second: ofkeli-iblis_2
+  - first:
+      213: 7377782436684393810
+    second: ofkeli-iblis_3
+  - first:
+      213: -8248267372561779909
+    second: ofkeli-iblis_4
+  - first:
+      213: -5750049918640496643
+    second: ofkeli-iblis_5
+  - first:
+      213: 3257438365265004836
+    second: ofkeli-iblis_6
+  - first:
+      213: -8456947670741803229
+    second: ofkeli-iblis_7
+  - first:
+      213: 4303168157771799870
+    second: ofkeli-iblis_8
+  - first:
+      213: 5204824661757177120
+    second: ofkeli-iblis_9
+  - first:
+      213: 4167464755746983237
+    second: ofkeli-iblis_10
+  - first:
+      213: 5705159513990326371
+    second: ofkeli-iblis_11
+  - first:
+      213: -8696244068283791417
+    second: ofkeli-iblis_12
+  - first:
+      213: 2442268629571263708
+    second: ofkeli-iblis_13
+  - first:
+      213: -5408263079581325242
+    second: ofkeli-iblis_14
+  - first:
+      213: -3054007107271379967
+    second: ofkeli-iblis_15
+  - first:
+      213: 8568997262984780559
+    second: ofkeli-iblis_16
+  - first:
+      213: -2181550825917950198
+    second: ofkeli-iblis_17
+  - first:
+      213: 6187317003175040902
+    second: ofkeli-iblis_18
+  - first:
+      213: 6522171889785938494
+    second: ofkeli-iblis_19
+  - first:
+      213: 7592414102606833399
+    second: ofkeli-iblis_20
+  - first:
+      213: 6708133727415548100
+    second: ofkeli-iblis_21
+  - first:
+      213: 506569206080947130
+    second: ofkeli-iblis_22
+  - first:
+      213: 6880841071672120224
+    second: ofkeli-iblis_23
+  - first:
+      213: 5139415006906704191
+    second: ofkeli-iblis_24
+  - first:
+      213: 403597886203308863
+    second: ofkeli-iblis_25
+  - first:
+      213: 5666449775966792021
+    second: ofkeli-iblis_26
+  - first:
+      213: 269260054335291011
+    second: ofkeli-iblis_27
+  - first:
+      213: -2003491838095090765
+    second: ofkeli-iblis_28
+  - first:
+      213: 5597717942487465629
+    second: ofkeli-iblis_29
+  - first:
+      213: -8341408610273346580
+    second: ofkeli-iblis_30
+  - first:
+      213: -295075274612295565
+    second: ofkeli-iblis_31
+  - first:
+      213: 6173554437143090828
+    second: ofkeli-iblis_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ofkeli-iblis_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1793
+        width: 86
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb52fd91a5994040800000000000000
+      internalID: 4632398213099445189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1828
+        width: 70
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd024bb967efbbe0800000000000000
+      internalID: -1459193312945500686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_2
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1853
+        width: 23
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f94d3022dd90980800000000000000
+      internalID: -8572077277560135815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_3
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 1793
+        width: 50
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d60b87906236660800000000000000
+      internalID: 7377782436684393810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_4
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 1797
+        width: 40
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33b20e9684488d80800000000000000
+      internalID: -8248267372561779909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_5
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1799
+        width: 34
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff5ba66018b330b0800000000000000
+      internalID: -5750049918640496643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_6
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1806
+        width: 43
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429895f3feeb43d20800000000000000
+      internalID: 3257438365265004836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_7
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1835
+        width: 103
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f1e5976e2e2aa80800000000000000
+      internalID: -8456947670741803229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_8
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1604
+        width: 157
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d92cce3ace7bb30800000000000000
+      internalID: 4303168157771799870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_9
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1631
+        width: 370
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02daa3a14704b3840800000000000000
+      internalID: 5204824661757177120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_10
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 1732
+        width: 161
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d424c7d1fc5d930800000000000000
+      internalID: 4167464755746983237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_11
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 1793
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368655ac95ccc2f40800000000000000
+      internalID: 5705159513990326371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_12
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 1793
+        width: 99
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7c8d5381cb05780800000000000000
+      internalID: -8696244068283791417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_13
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 1513
+        width: 147
+        height: 320
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdcdcaff06ea4e120800000000000000
+      internalID: 2442268629571263708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_14
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 1507
+        width: 206
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648e1b1226df1f4b0800000000000000
+      internalID: -5408263079581325242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_15
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 1603
+        width: 131
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104329d77bcfd95d0800000000000000
+      internalID: -3054007107271379967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_16
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1183
+        width: 567
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b90853c913be670800000000000000
+      internalID: 8568997262984780559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_17
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 1602
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0753b9051399b1e0800000000000000
+      internalID: -2181550825917950198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_18
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 1520
+        width: 170
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6879bf65804cdd550800000000000000
+      internalID: 6187317003175040902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_19
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1183
+        width: 236
+        height: 411
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32aabe17c8638a50800000000000000
+      internalID: 6522171889785938494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_20
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 1180
+        width: 266
+        height: 405
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6eb85666cad5960800000000000000
+      internalID: 7592414102606833399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_21
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 1178
+        width: 202
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c8bb687514181d50800000000000000
+      internalID: 6708133727415548100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_22
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 1175
+        width: 170
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab34b9e4202b70700800000000000000
+      internalID: 506569206080947130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_23
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 1178
+        width: 126
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a35fe89f78ad7f50800000000000000
+      internalID: 6880841071672120224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_24
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 1362
+        width: 101
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f316cff08bed25740800000000000000
+      internalID: 5139415006906704191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_25
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 1389
+        width: 67
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b2f3f932ed99500800000000000000
+      internalID: 403597886203308863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_26
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 1389
+        width: 32
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559a7129c0643ae40800000000000000
+      internalID: 5666449775966792021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_27
+      rect:
+        serializedVersion: 2
+        x: 1861
+        y: 1430
+        width: 166
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e7bd2c79a9cb300800000000000000
+      internalID: 269260054335291011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_28
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 1351
+        width: 40
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb92f7c9ca2234e0800000000000000
+      internalID: -2003491838095090765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_29
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 1178
+        width: 127
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ebbca8fc61fad40800000000000000
+      internalID: 5597717942487465629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_30
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 1178
+        width: 262
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebb54a401d5d3c80800000000000000
+      internalID: -8341408610273346580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_31
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 1026
+        height: 1171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378bbb2e99ea7ebf0800000000000000
+      internalID: -295075274612295565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ofkeli-iblis_32
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 4
+        width: 991
+        height: 1166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86537b3d0fdca550800000000000000
+      internalID: 6173554437143090828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
