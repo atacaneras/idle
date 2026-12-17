@@ -1,0 +1,2457 @@
+fileFormatVersion: 2
+guid: b0b673c25e6d3b04490265ddfb26e21e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 704145674041293899
+    second: koruyucu-melek_2_0
+  - first:
+      213: -4964701238196551991
+    second: koruyucu-melek_2_1
+  - first:
+      213: -8992172167091012136
+    second: koruyucu-melek_2_2
+  - first:
+      213: -4469410419605532853
+    second: koruyucu-melek_2_3
+  - first:
+      213: -3127709682737114549
+    second: koruyucu-melek_2_4
+  - first:
+      213: 3358141852832251551
+    second: koruyucu-melek_2_5
+  - first:
+      213: -9062679943076691951
+    second: koruyucu-melek_2_6
+  - first:
+      213: 2040493768441049701
+    second: koruyucu-melek_2_7
+  - first:
+      213: 6430386119243056501
+    second: koruyucu-melek_2_8
+  - first:
+      213: -2240300527982252796
+    second: koruyucu-melek_2_9
+  - first:
+      213: 807915792902648534
+    second: koruyucu-melek_2_10
+  - first:
+      213: -1102468296759996789
+    second: koruyucu-melek_2_11
+  - first:
+      213: -2611578802373946344
+    second: koruyucu-melek_2_12
+  - first:
+      213: -5261387087742635108
+    second: koruyucu-melek_2_13
+  - first:
+      213: 531823184609674485
+    second: koruyucu-melek_2_14
+  - first:
+      213: 3609996929764300300
+    second: koruyucu-melek_2_15
+  - first:
+      213: -4622060855354904947
+    second: koruyucu-melek_2_16
+  - first:
+      213: -5415276101970495079
+    second: koruyucu-melek_2_17
+  - first:
+      213: -7776077261420888541
+    second: koruyucu-melek_2_18
+  - first:
+      213: -202464176418328347
+    second: koruyucu-melek_2_19
+  - first:
+      213: -6804819884640170818
+    second: koruyucu-melek_2_20
+  - first:
+      213: -4398196040739067388
+    second: koruyucu-melek_2_21
+  - first:
+      213: -3464858350300019920
+    second: koruyucu-melek_2_22
+  - first:
+      213: 5858115704503008401
+    second: koruyucu-melek_2_23
+  - first:
+      213: -7308534547845083950
+    second: koruyucu-melek_2_24
+  - first:
+      213: 8146837077558633361
+    second: koruyucu-melek_2_25
+  - first:
+      213: -8368952286626529828
+    second: koruyucu-melek_2_26
+  - first:
+      213: -3640513493584123855
+    second: koruyucu-melek_2_27
+  - first:
+      213: 1437835094964896024
+    second: koruyucu-melek_2_28
+  - first:
+      213: 2342278287362914627
+    second: koruyucu-melek_2_29
+  - first:
+      213: 9037270632863660938
+    second: koruyucu-melek_2_30
+  - first:
+      213: 2523032267613544992
+    second: koruyucu-melek_2_31
+  - first:
+      213: -3074489745214944377
+    second: koruyucu-melek_2_32
+  - first:
+      213: 9072882484256421361
+    second: koruyucu-melek_2_33
+  - first:
+      213: 1714823840557885056
+    second: koruyucu-melek_2_34
+  - first:
+      213: -9130213070838636825
+    second: koruyucu-melek_2_35
+  - first:
+      213: -5170961106223338083
+    second: koruyucu-melek_2_36
+  - first:
+      213: -6399912760962463506
+    second: koruyucu-melek_2_37
+  - first:
+      213: -6927021670917124294
+    second: koruyucu-melek_2_38
+  - first:
+      213: 5154927844429283049
+    second: koruyucu-melek_2_39
+  - first:
+      213: -2553954940139086663
+    second: koruyucu-melek_2_40
+  - first:
+      213: 6383122256419324929
+    second: koruyucu-melek_2_41
+  - first:
+      213: -4566844440463706236
+    second: koruyucu-melek_2_42
+  - first:
+      213: 5292285399716149343
+    second: koruyucu-melek_2_43
+  - first:
+      213: -5477748840522196244
+    second: koruyucu-melek_2_44
+  - first:
+      213: 4733813343325694849
+    second: koruyucu-melek_2_45
+  - first:
+      213: 3825395053271809890
+    second: koruyucu-melek_2_46
+  - first:
+      213: 2753634259155033657
+    second: koruyucu-melek_2_47
+  - first:
+      213: 7649233880331938846
+    second: koruyucu-melek_2_48
+  - first:
+      213: -9046742642961580930
+    second: koruyucu-melek_2_49
+  - first:
+      213: 8797542438650852402
+    second: koruyucu-melek_2_50
+  - first:
+      213: -337128639394936190
+    second: koruyucu-melek_2_51
+  - first:
+      213: -8419584534326458389
+    second: koruyucu-melek_2_52
+  - first:
+      213: -7611402338362358781
+    second: koruyucu-melek_2_53
+  - first:
+      213: 6315836527956799911
+    second: koruyucu-melek_2_54
+  - first:
+      213: -2617273153718499921
+    second: koruyucu-melek_2_55
+  - first:
+      213: 3698538078382013804
+    second: koruyucu-melek_2_56
+  - first:
+      213: -1487774685910944148
+    second: koruyucu-melek_2_57
+  - first:
+      213: 2364075730083087946
+    second: koruyucu-melek_2_58
+  - first:
+      213: 30592579997841751
+    second: koruyucu-melek_2_59
+  - first:
+      213: -7404754399658652726
+    second: koruyucu-melek_2_60
+  - first:
+      213: -590029242625932553
+    second: koruyucu-melek_2_61
+  - first:
+      213: 7027372152897506949
+    second: koruyucu-melek_2_62
+  - first:
+      213: -4877081188354683017
+    second: koruyucu-melek_2_63
+  - first:
+      213: 829830819982911674
+    second: koruyucu-melek_2_64
+  - first:
+      213: 4439200280763122261
+    second: koruyucu-melek_2_65
+  - first:
+      213: -2982907520075221990
+    second: koruyucu-melek_2_66
+  - first:
+      213: 3692812336337979848
+    second: koruyucu-melek_2_67
+  - first:
+      213: -861729786101672892
+    second: koruyucu-melek_2_68
+  - first:
+      213: -5429428372501088812
+    second: koruyucu-melek_2_69
+  - first:
+      213: -1552566697569938246
+    second: koruyucu-melek_2_70
+  - first:
+      213: 2193366925397242878
+    second: koruyucu-melek_2_71
+  - first:
+      213: -8973554799949914122
+    second: koruyucu-melek_2_72
+  - first:
+      213: -7734685240001998375
+    second: koruyucu-melek_2_73
+  - first:
+      213: -5503022593129532644
+    second: koruyucu-melek_2_74
+  - first:
+      213: 465342681631780913
+    second: koruyucu-melek_2_75
+  - first:
+      213: -7916888062915216715
+    second: koruyucu-melek_2_76
+  - first:
+      213: 1233977396793781602
+    second: koruyucu-melek_2_77
+  - first:
+      213: -7949582532168266691
+    second: koruyucu-melek_2_78
+  - first:
+      213: 8810451864027975797
+    second: koruyucu-melek_2_79
+  - first:
+      213: 1598053618579196320
+    second: koruyucu-melek_2_80
+  - first:
+      213: 5794093359991364412
+    second: koruyucu-melek_2_81
+  - first:
+      213: -1959673627555170483
+    second: koruyucu-melek_2_82
+  - first:
+      213: 8550853974179038539
+    second: koruyucu-melek_2_83
+  - first:
+      213: -4284277306523028818
+    second: koruyucu-melek_2_84
+  - first:
+      213: 5361047579279749747
+    second: koruyucu-melek_2_85
+  - first:
+      213: -3936541061349938842
+    second: koruyucu-melek_2_86
+  - first:
+      213: 6096498558042093651
+    second: koruyucu-melek_2_87
+  - first:
+      213: 8897169986979241233
+    second: koruyucu-melek_2_88
+  - first:
+      213: 4989876476059916846
+    second: koruyucu-melek_2_89
+  - first:
+      213: 8986975898502906498
+    second: koruyucu-melek_2_90
+  - first:
+      213: -1651686829493482649
+    second: koruyucu-melek_2_91
+  - first:
+      213: -2522550401581302832
+    second: koruyucu-melek_2_92
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 7
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: koruyucu-melek_2_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1730
+        width: 125
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4cfb5382c0a5c900800000000000000
+      internalID: 704145674041293899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_1
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1729
+        width: 125
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce3a592786d91bb0800000000000000
+      internalID: -4964701238196551991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_2
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1732
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ddb26d7e03653380800000000000000
+      internalID: -8992172167091012136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_3
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1726
+        width: 125
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f8bff37e679f1c0800000000000000
+      internalID: -4469410419605532853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_4
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 1724
+        width: 125
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4297e76d942894d0800000000000000
+      internalID: -3127709682737114549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_5
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1720
+        width: 181
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e307319348a9e20800000000000000
+      internalID: 3358141852832251551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_6
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 1720
+        width: 181
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1104bdf9b94ea3280800000000000000
+      internalID: -9062679943076691951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_7
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 1697
+        width: 96
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562b35a754a415c10800000000000000
+      internalID: 2040493768441049701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_8
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 1693
+        width: 97
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575c5161b125d3950800000000000000
+      internalID: 6430386119243056501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_9
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 1681
+        width: 164
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d6f771a8ad8e0e0800000000000000
+      internalID: -2240300527982252796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_10
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 1687
+        width: 110
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2f364122b463b00800000000000000
+      internalID: 807915792902648534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_11
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 1687
+        width: 111
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e8d7bdcee33b0f0800000000000000
+      internalID: -1102468296759996789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_12
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 1687
+        width: 93
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8149f8d7aeec1cbd0800000000000000
+      internalID: -2611578802373946344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_13
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 1625
+        width: 97
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93f549d15ccbf6b0800000000000000
+      internalID: -5261387087742635108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_14
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 1625
+        width: 122
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f40af16e5a616700800000000000000
+      internalID: 531823184609674485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_15
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1223
+        width: 265
+        height: 496
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c061adeb419491230800000000000000
+      internalID: 3609996929764300300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_16
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1427
+        width: 111
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e255a04242bdfb0800000000000000
+      internalID: -4622060855354904947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_17
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 1427
+        width: 178
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999f26d931319d4b0800000000000000
+      internalID: -5415276101970495079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_18
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1423
+        width: 178
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ef30f1ee2d51490800000000000000
+      internalID: -7776077261420888541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_19
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 1423
+        width: 178
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0f7dc77e3b03df0800000000000000
+      internalID: -202464176418328347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_20
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 1408
+        width: 113
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc028f4e5c6091a0800000000000000
+      internalID: -6804819884640170818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_21
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1408
+        width: 112
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ae73be00876f2c0800000000000000
+      internalID: -4398196040739067388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_22
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1398
+        width: 166
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033425120b95aefc0800000000000000
+      internalID: -3464858350300019920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_23
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 1470
+        width: 112
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19cf90412353c4150800000000000000
+      internalID: 5858115704503008401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_24
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 1513
+        width: 142
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc060f0d8ed29a90800000000000000
+      internalID: -7308534547845083950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_25
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 1438
+        width: 179
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1932dd288216f0170800000000000000
+      internalID: 8146837077558633361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_26
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1059
+        width: 248
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cddbe656c328bdb80800000000000000
+      internalID: -8368952286626529828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_27
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1055
+        width: 238
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138e6ee044c4a7dc0800000000000000
+      internalID: -3640513493584123855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_28
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1350
+        width: 127
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81109f0a66734f310800000000000000
+      internalID: 1437835094964896024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_29
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 1350
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349706341b1718020800000000000000
+      internalID: 2342278287362914627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_30
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 1350
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b78e252c5da6d70800000000000000
+      internalID: 9037270632863660938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_31
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 1350
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02224f3da7c930320800000000000000
+      internalID: 2523032267613544992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_32
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 1350
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78bc1e6bdd73555d0800000000000000
+      internalID: -3074489745214944377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_33
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 1350
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5b7fa9c8a59ed70800000000000000
+      internalID: 9072882484256421361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_34
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 1320
+        width: 64
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086e2dc82374cc710800000000000000
+      internalID: 1714823840557885056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_35
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 1322
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eed8050697fa4180800000000000000
+      internalID: -9130213070838636825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_36
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 1322
+        width: 112
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d6234554e0d38b0800000000000000
+      internalID: -5170961106223338083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_37
+      rect:
+        serializedVersion: 2
+        x: 1499
+        y: 1339
+        width: 142
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8c7598041fe27a0800000000000000
+      internalID: -6399912760962463506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_38
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1331
+        width: 181
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f4d81cd764edf90800000000000000
+      internalID: -6927021670917124294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_39
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 1335
+        width: 164
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee3af1009bf98740800000000000000
+      internalID: 5154927844429283049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_40
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1053
+        width: 179
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bcd7ac63878e8cd0800000000000000
+      internalID: -2553954940139086663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_41
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 1053
+        width: 172
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10483cb7fd7659850800000000000000
+      internalID: 6383122256419324929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_42
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1039
+        width: 166
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48771b57d2f4f90c0800000000000000
+      internalID: -4566844440463706236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_43
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 1039
+        width: 166
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5831140889f17940800000000000000
+      internalID: 5292285399716149343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_44
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 1165
+        width: 142
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceadddfa3702bf3b0800000000000000
+      internalID: -5477748840522196244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_45
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1224
+        width: 181
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18baee9a722e1b140800000000000000
+      internalID: 4733813343325694849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_46
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 1190
+        width: 160
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f7dcb7888861530800000000000000
+      internalID: 3825395053271809890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_47
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 711
+        width: 265
+        height: 496
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e1842f4cfd63620800000000000000
+      internalID: 2753634259155033657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_48
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 977
+        width: 144
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c6111dfa9872a60800000000000000
+      internalID: 7649233880331938846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_49
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 1117
+        width: 181
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c75e77f73837280800000000000000
+      internalID: -9046742642961580930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_50
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 1015
+        width: 160
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23435309c36271a70800000000000000
+      internalID: 8797542438650852402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_51
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 690
+        width: 198
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a0145e947425bf0800000000000000
+      internalID: -337128639394936190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_52
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 687
+        width: 248
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be749139970a72b80800000000000000
+      internalID: -8419584534326458389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_53
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 685
+        width: 234
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304855376edde5690800000000000000
+      internalID: -7611402338362358781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_54
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 965
+        width: 61
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a13d440cdb56a750800000000000000
+      internalID: 6315836527956799911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_55
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 964
+        width: 60
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa541700fe39dabd0800000000000000
+      internalID: -2617273153718499921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_56
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 961
+        width: 65
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d373e59c8d35330800000000000000
+      internalID: 3698538078382013804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_57
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 961
+        width: 64
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66b5744ecc5a5be0800000000000000
+      internalID: -1487774685910944148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_58
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 937
+        width: 109
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4689b1e952eec020800000000000000
+      internalID: 2364075730083087946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_59
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 1010
+        width: 181
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759b8871acfac6000800000000000000
+      internalID: 30592579997841751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_60
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 680
+        width: 165
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbc5570b170d3990800000000000000
+      internalID: -7404754399658652726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_61
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 680
+        width: 165
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2403aa78bcfc7f0800000000000000
+      internalID: -590029242625932553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_62
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 655
+        width: 166
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e8ded8dbd368160800000000000000
+      internalID: 7027372152897506949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_63
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 803
+        width: 142
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f0163cf70215cb0800000000000000
+      internalID: -4877081188354683017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_64
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 856
+        width: 181
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8a0c0fbb6248b00800000000000000
+      internalID: 829830819982911674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_65
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 888
+        width: 155
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55243bda2253b9d30800000000000000
+      internalID: 4439200280763122261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_66
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 183
+        height: 700
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1433142a659a96d0800000000000000
+      internalID: -2982907520075221990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_67
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 629
+        width: 142
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c90b9921418f3330800000000000000
+      internalID: 3692812336337979848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_68
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 702
+        width: 184
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444590f33558a04f0800000000000000
+      internalID: -861729786101672892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_69
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 701
+        width: 152
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d535ab59abc6a4b0800000000000000
+      internalID: -5429428372501088812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_70
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 380
+        width: 332
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab41e3d70dc247ae0800000000000000
+      internalID: -1552566697569938246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_71
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 378
+        width: 328
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3b4620997607e10800000000000000
+      internalID: 2193366925397242878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_72
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 374
+        width: 332
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ffdb701477877380800000000000000
+      internalID: -8973554799949914122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_73
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 372
+        width: 165
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1593c11c0e8a490800000000000000
+      internalID: -7734685240001998375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_74
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 359
+        width: 111
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13b0999b1651a3b0800000000000000
+      internalID: -5503022593129532644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_75
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 435
+        width: 145
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1307d7514ba357600800000000000000
+      internalID: 465342681631780913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_76
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 536
+        width: 219
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba78639040912290800000000000000
+      internalID: -7916888062915216715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_77
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 536
+        width: 117
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d21cc87e7ff1110800000000000000
+      internalID: 1233977396793781602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_78
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 15
+        width: 178
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3cc5714ec86da190800000000000000
+      internalID: -7949582532168266691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_79
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 9
+        width: 198
+        height: 360
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570d0126a43054a70800000000000000
+      internalID: 8810451864027975797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_80
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 275
+        width: 179
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9c07b9c4d6d2610800000000000000
+      internalID: 1598053618579196320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_81
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 369
+        width: 228
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b1cb56631c86050800000000000000
+      internalID: 5794093359991364412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_82
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 6
+        width: 248
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d477fd1f737ddc4e0800000000000000
+      internalID: -1959673627555170483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_83
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 6
+        width: 248
+        height: 358
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45cd29926cbaa670800000000000000
+      internalID: 8550853974179038539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_84
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 303
+        width: 94
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea27d612d703b84c0800000000000000
+      internalID: -4284277306523028818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_85
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 303
+        width: 150
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372ffea8e54466a40800000000000000
+      internalID: 5361047579279749747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_86
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 303
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6696f7ae2c89e59c0800000000000000
+      internalID: -3936541061349938842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_87
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 199
+        width: 230
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358b7cd432d1b9450800000000000000
+      internalID: 6096498558042093651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_88
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 6
+        width: 156
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d1a24c6f8197b70800000000000000
+      internalID: 8897169986979241233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_89
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 199
+        width: 95
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a11aca73a9f3540800000000000000
+      internalID: 4989876476059916846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_90
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 6
+        width: 179
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2824343f6f628bc70800000000000000
+      internalID: 8986975898502906498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_91
+      rect:
+        serializedVersion: 2
+        x: 1481
+        y: 3
+        width: 202
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b89df54970419e0800000000000000
+      internalID: -1651686829493482649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: koruyucu-melek_2_92
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 6
+        width: 234
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db3ab956c91efcd0800000000000000
+      internalID: -2522550401581302832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
